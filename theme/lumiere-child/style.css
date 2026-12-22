@@ -1,3 +1,12 @@
+/*
+Theme Name: LUMIÈRE Child
+Template: twentytwentyfour
+Description: LUMIÈRE BEAUTY CLINIC のLP用。Twenty Twenty-Four の子テーマ。
+Author: KATORI
+Version: 1.0.0
+Text Domain: lumiere-child
+*/
+
 /* 共通 */
 .lp-button .wp-block-button__link {
     font-weight: 500;
@@ -12,7 +21,7 @@
     font-family: "Cormorant Garamond", "Noto Sans JP", sans-serif;
     font-size: 1.5rem;
     line-height: 1.1;
-    color: var(--wp-preset--color--contrast);
+    color: var(--wp--preset--color--contrast);
 }
 .lp-price strong {
     font-size: 3rem;
@@ -31,7 +40,7 @@
     padding: 0.3em 1.2em;
     border-radius: 999px;
 }
-.lp-fv /lp-fv__title {
+.lp-fv .lp-fv__title {
     font-size: clamp(2.5rem,4.5vw, 4rem);
     line-height: 1.35;
 }
@@ -39,7 +48,7 @@
     padding: 0 1.5em;
     text-align: center;
 }
-.lp .lp-fv__feature + .lp-fv__feature {
+.lp-fv .lp-fv__feature + .lp-fv__feature {
     border-left:1px solid var(--wp--preset--color--accent-4);
 }
 .lp-badge .wp-block-button__link {
@@ -54,7 +63,7 @@
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
     box-shadow: 0 8px 24px rgba(47, 74, 110, 0.1);
-    color: var(--wp-preset--color--contrast);
+    color: var(--wp--preset--color--contrast);
     font-family: "Shippori Mincho", serif;
     font-size: 1rem;
     line-height: 1.5;
@@ -83,12 +92,13 @@
     padding-left: 0;
     list-style: none;
     font-size: 0.875rem;
+    text-align: left;
 }
 .lp-fv .lp-fv__checks li {
     position: relative;
     padding-left: 1.6em;
 }
-.lp-fv .lp-fv__cyecks li::before {
+.lp-fv .lp-fv__checks li::before {
     content: "";
     position: absolute;
     top: 0.6em;
@@ -133,6 +143,8 @@
   }
 
   .lp-fv .lp-fv__offer {
+    flex-direction: column;
+    gap: 20px;
     justify-content: center;
     padding: 24px 20px !important;
     text-align: center;
