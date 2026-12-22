@@ -22,6 +22,7 @@ Text Domain: lumiere-child
     font-size: 1.5rem;
     line-height: 1.1;
     color: var(--wp--preset--color--contrast);
+    font-variant-numeric: lining-nums;
 }
 .lp-price strong {
     font-size: 3rem;
@@ -128,6 +129,9 @@ Text Domain: lumiere-child
     }
     .lp-fv .lp-fv__title {
         font-size: 2.25rem;
+    }
+    .lp-fv .lp-fv__features {
+        justify-content: center;
     }
     .lp-fv .lp-fv__feature {
         padding: 0 0.75em;
