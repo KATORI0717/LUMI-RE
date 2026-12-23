@@ -216,3 +216,109 @@ Text Domain: lumiere-child
 header.wp-block-template-part {
     background: linear-gradient(90deg, #f9ebe6 0%, #e6eef8 35%, #c9e0ee 65%, #bdd8e4 100%);
 }
+@media (max-width: 999px) {
+    header .wp-block-navigation__responsive-container-open:not(.always-shown) {
+        display: flex;
+    }
+    header .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+        display: none;
+    }
+    .lp-fv .lp-fv__price {
+        justify-content: center;
+    }
+    .lp-fv .lp-fv__cta {
+        margin-right: auto;
+    }
+}
+@media (max-width: 781px) {
+    .wp-block-cover.lp-fv {
+        background: linear-gradient(180deg, #c5dfec 0, #dcebf5 300px, #f3f5fb 480px, #fbf1ed 100%);
+    }
+    .lp-fv .wp-block-cover__image-background {
+        right: 0;
+        width: 100%;
+        height: 370px;
+        object-position: 71% 0;
+        -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
+        mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
+    }
+    .lp-fv .wp-block-cover__background {
+        background:
+            radial-gradient(circle at 10% 60px, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2) 15px, transparent 20px),
+            radial-gradient(circle at 9% 235px, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2) 21px, transparent 27px),
+            radial-gradient(circle at 100% 0, rgba(255, 250, 240, 0.65), transparent 170px) !important;
+    }
+    .lp-fv .lp-fv__body {
+        --fv-width: 100%;
+        width: 100%;
+        max-width: 470px;
+        padding: 306px 20px 26px;
+    }
+    .lp-fv .lp-fv__labels {
+        gap: 10px;
+        font-size: 1.0625rem;
+    }
+    .lp-fv .lp-fv__label {
+        padding: 4px 0;
+    }
+    .lp-fv .lp-fv__sub {
+        margin-top: 14px;
+    }
+    .lp-fv .lp-fv__title {
+        font-size: min(12.3vw, 4rem);
+        line-height: 1.2;
+        letter-spacing: 0;
+    }
+    .lp-badge {
+        width: 30.5%;
+    }
+    .lp-badge .wp-block-button__link {
+        font-size: 0.75rem;
+    }
+    .lp-fv .lp-fv__ribbon {
+        flex-direction: column;
+        gap: 0;
+    }
+    .lp-fv .lp-fv__trial {
+        padding-right: 0;
+        border-right: none;
+        font-size: 1.4375rem;
+    }
+    .lp-fv .lp-fv__menu {
+        font-size: 0.875rem;
+    }
+    .lp-fv .lp-fv__price {
+        justify-content: center;
+        gap: 10px 14px;
+        padding: 14px 20px 22px;
+    }
+    .lp-fv .lp-fv__limited {
+        padding: 0 10px;
+        font-size: 0.9375rem;
+    }
+    .lp-fv .lp-price {
+        font-size: 1rem;
+    }
+    .lp-fv .lp-price strong {
+        font-size: 4.125rem;
+    }
+    .lp-fv .lp-fv__cta, .lp-fv .lp-button {
+        width: 100%;
+        max-width: 470px;
+    }
+    .lp-fv .lp-button .wp-block-button__link {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 1em 0;
+        text-align: center;
+    }
+    .lp-fv .lp-fv__note {
+        order: 1;
+        width: 100%;
+        font-size: 0.6875rem;
+        text-align: center;
+    }
+    .lp-fv .lp-fv__note br {
+        display: none;
+    }
+}
