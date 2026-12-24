@@ -216,6 +216,73 @@ Text Domain: lumiere-child
 header.wp-block-template-part {
     background: linear-gradient(90deg, #f9ebe6 0%, #e6eef8 35%, #c9e0ee 65%, #bdd8e4 100%);
 }
+.lp-worry {
+    display: grid;
+    grid-template-columns: 42% 1fr auto;
+    gap: 0 3%;
+    margin-top: 0;
+    padding: 90px 0 110px;
+    background: linear-gradient(180deg, #fff, #e9f1fa);
+}
+.lp-worry .lp-worry__photo {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+}
+.lp-worry .lp-worry__photo img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    object-position: 22% 50%;
+    border-radius: 0 56px 56px 0;
+}
+.lp-worry .lp-worry__title {
+    grid-column: 3;
+    grid-row: 1;
+    margin: 0;
+    padding-top: 2em;
+    padding-right: max(40px, calc((100vw - 1200px) / 2 ));
+    font-size: clamp(2rem, 3.4vw, 2.75rem);
+    line-height: 1.6;
+    letter-spacing: 0.14em;
+    text-indent: -2em;
+    writing-mode: vertical-rl;
+}
+.lp-worry .lp-worry__text {
+    grid-column: 2;
+    grid-row: 1;
+    padding-top: 36px;
+}
+.lp-worry .lp-worry__voice {
+    margin: 0 0 36px;
+    color: var(--wp--preset--color--contrast);
+    font-family:  "Shippori Mincho", serif;
+    font-size: clamp(1rem, 1.65vw, 1.3125rem);
+    line-height: 1.6;
+    letter-spacing: 0.05em;
+}
+.lp-worry .lp-worry__voice:nth-child(1),
+.lp-worry .lp-worry__voice:nth-child(4) {
+    font-size: clamp(1.1875rem, 2.05vw, 1.6875rem);
+}
+.lp-worry .lp-worry__voice:nth-child(2),
+.lp-worry .lp-worry__voice:nth-child(3) {
+    margin-left: 2.4vw;
+}
+.lp-worry .lp-worry__voice strong {
+    display: block;
+    color: var(--wp--preset--color--accent);
+    font-family:  "Noto Sans JP", sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+}
+.lp-worry .lp-worry__end {
+    margin: 64px 0 0;
+    color: var(--wp--preset--color--contrast);
+    font-size: clamp(0.875rem, 1.35vw, 1rem);
+    line-height: 2;
+}
 @media (max-width: 999px) {
     header .wp-block-navigation__responsive-container-open:not(.always-shown) {
         display: flex;
