@@ -31,29 +31,21 @@ Text Domain: lumiere-child
 .wp-block-cover.lp-fv {
     min-height: 0;
     padding: 0;
-    background: linear-gradient(115deg, #f9ebe6 0%, #e6eef8 30%, #c5dfec 62%, #b5d3df 100%);
+    background: linear-gradient(100deg, #fdf5f1 0%, #f1f6fa 34%, #dfeef6 70%);
     color: var(--wp--preset--color--contrast);
 }
 .lp-fv .wp-block-cover__image-background {
     left: auto;
-    right: -8%;
-    width: 94%;
+    right: 0;
+    width: min(74%, 1100px);
     max-width: none;
     height: calc(100% - 170px);
-    object-position: 50% 0;
-    filter: brightness(1.07);
-    -webkit-mask-image: linear-gradient(90deg, transparent 5%, #000 38%);
-    mask-image: linear-gradient(90deg, transparent 5%, #000 38%);
+    object-position: 70% 0;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 40%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 40%);
 }
 .lp-fv .wp-block-cover__background {
-    background:
-        radial-gradient(circle at 45% 8%, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2) 14px, transparent 18px),
-        radial-gradient(circle at 51% 20%, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2) 24px, transparent 30px),
-        radial-gradient(circle at 50% 64%, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2) 32px, transparent 39px),
-        conic-gradient(from 218deg at 100% 0, transparent, rgba(255, 255, 255, 0.14) 8deg, transparent 16deg 22deg, rgba(255, 255, 255, 0.12) 30deg, transparent 40deg),
-        radial-gradient(circle at 100% 0, rgba(255, 250, 240, 0.6), transparent 34%),
-        radial-gradient(ellipse at 22% 42%, rgba(255, 255, 255, 0.8), transparent 42%) !important;
-    opacity: 1 !important;
+    background: none !important;
 }
 .lp-fv .lp-fv__body {
    --fv-width: clamp(340px, 36.8vw, 470px);
@@ -134,9 +126,8 @@ Text Domain: lumiere-child
     background:
         radial-gradient(ellipse 28% 15% at 38% 18%, #fff 30%, transparent 100%),
         radial-gradient(ellipse 60% 30% at 60% 88%, rgba(255, 246, 238, 0.95), transparent 75%),
-        radial-gradient(circle, transparent 61%, rgba(255, 255, 255, 0.85) 68%),
         radial-gradient(circle at 38% 30%, #fffdf9 0, #fbf6f0 30%, #efe9e6 52%, #d9d8e0 72%, #c3c9d8 88%);
-    box-shadow: 0 12px 20px rgba(47, 74, 110, 0.26);
+    box-shadow: 0 10px 22px rgba(47, 74, 110, 0.18);
     color: var(--wp--preset--color--accent);
     font-size: 0.875rem;
     font-weight: 500;
@@ -214,7 +205,7 @@ Text Domain: lumiere-child
     white-space: nowrap;
 }
 header.wp-block-template-part {
-    background: linear-gradient(90deg, #f9ebe6 0%, #e6eef8 35%, #c9e0ee 65%, #bdd8e4 100%);
+    background: #fbfdfe;
 }
 .lp-worry {
     display: grid;
@@ -362,6 +353,35 @@ header.wp-block-template-part {
     aspect-ratio: 1;
     border-radius: 50%;
 }
+.lp-menu {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    margin-top: 0;
+    padding: 110px max(40px, calc((100vw - 1200px) / 2)) 100px;
+    background: linear-gradient(180deg, #fbf1ed, #fff 38%);
+}
+.lp-menu .lp-menu__title {
+    margin: 0;
+    font-size: clamp(2rem, 3.3vw, 2.625rem);
+    line-height: 1.6;
+    letter-spacing: 0.12em;
+}
+.lp-menu .lp-menu__intro {
+    margin: 0 0 8px;
+    line-height: 2;
+}
+.lp-menu .lp-menu__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column: 1 / 3;
+    margin: 64px 0 0 ;
+}
+.lp-menu .lp-menu__note {
+    grid-column: 1 / 3;
+    margin: 48px 0 0;
+    font-size: 0.75rem;
+}
 @media (max-width: 999px) {
     header .wp-block-navigation__responsive-container-open:not(.always-shown) {
         display: flex;
@@ -420,21 +440,15 @@ header.wp-block-template-part {
 }
 @media (max-width: 781px) {
     .wp-block-cover.lp-fv {
-        background: linear-gradient(180deg, #c5dfec 0, #dcebf5 300px, #f3f5fb 480px, #fbf1ed 100%);
+        background: linear-gradient(180deg, #dfeef6 0, #f6f9fc 370px, #fdf7f4 100%);
     }
     .lp-fv .wp-block-cover__image-background {
         right: 0;
         width: 100%;
-        height: 370px;
-        object-position: 71% 0;
+        height: 330px;
+        object-position: 84% 0;
         -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
         mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
-    }
-    .lp-fv .wp-block-cover__background {
-        background:
-            radial-gradient(circle at 10% 60px, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2) 15px, transparent 20px),
-            radial-gradient(circle at 9% 235px, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.2) 21px, transparent 27px),
-            radial-gradient(circle at 100% 0, rgba(255, 250, 240, 0.65), transparent 170px) !important;
     }
     .lp-fv .lp-fv__body {
         --fv-width: 100%;
