@@ -382,6 +382,85 @@ header.wp-block-template-part {
     margin: 48px 0 0;
     font-size: 0.75rem;
 }
+.lp-menu .lp-menu__item {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    align-items: start;
+    position: relative;
+    margin: 0;
+    padding: 0 clamp(22px, 3vw, 40px);
+    border-left: 1px solid #c9d8ea;
+}
+.lp-menu .lp-menu__item:last-child {
+    border-right: 1px solid #c9d8ea;
+}
+.lp-menu .lp-menu__worry {
+    position: absolute;
+    top: 0;
+    left: clamp(22px, 3vw, 40px);
+    margin: 0;
+    color: var(--wp--preset--color--contrast);
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.625rem;
+    line-height: 1.3;
+    letter-spacing: 0.2em;
+    writing-mode: vertical-rl;
+}
+.lp-menu .lp-menu__face {
+    justify-self: end;
+    width: 84%;
+    max-width: 270px;
+    margin: 0 0 28px;
+}
+.lp-menu .lp-menu__face img {
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid #c9d8ea;
+}
+.lp-menu .lp-menu__item h3 {
+    margin: 0 0 12px;
+    font-size: clamp(1.25rem, 1.9vw, 1.5rem);
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+}
+.lp-menu .lp-menu__lead {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 2;
+}
+.lp-menu .lp-menu__price {
+    margin: 22px 0 20px;
+    color: var(--wp--preset--color--contrast);
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+.lp-menu .lp-menu__price strong {
+    margin: 0 4px 0 8px;
+    font-family:  "Cormorant Garamond", serif;
+    font-size: clamp(2.25rem, 3.4vw, 2.75rem);
+    font-weight: 500;
+    font-variant-numeric: lining-nums;
+    line-height: 1;
+}
+.lp-menu .lp-menu__detail {
+    margin: 0;
+    padding: 0;
+    font-size: 0.8125rem;
+    line-height: 1.8;
+    list-style: none;
+}
+.lp-menu .lp-menu__detail li {
+    display: grid;
+    grid-template-columns: 6.5em 1fr;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid #dce9f5;
+}
+.lp-menu .lp-menu__detail strong {
+    color: var(--wp--preset--color--accent);
+    font-weight: 400;
+}
 @media (max-width: 999px) {
     header .wp-block-navigation__responsive-container-open:not(.always-shown) {
         display: flex;
