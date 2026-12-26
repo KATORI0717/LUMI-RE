@@ -646,7 +646,55 @@ header .wp-block-button__link {
     letter-spacing: 0;
     word-break: auto-phrase;
 }
-
+.lp-doctor {
+    display: grid;
+    grid-template-columns: 46% 1fr;
+    align-items: center;
+    gap: 7%;
+    margin-top: 0;
+    padding: 100px max(40px, calc((100vw - 1200px) / 2)) 100px 0;
+    background: linear-gradient(180deg, #FFF, #fbf1ed);
+}
+.lp-doctor .lp-doctor__photo {
+    margin: 0;
+}
+.lp-doctor .lp-doctor__photo img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: 50% 8%;
+    border-radius: 0 56px 56px 0;
+}
+.lp-doctor .lp-doctor__text {
+    margin: 0;
+}
+.lp-doctor .lp-doctor__title {
+    margin: 0;
+    font-size: clamp(1.375rem, 2.7vw, 2.375rem);
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+    text-indent: -0.5em;
+}
+.lp-doctor .lp-doctor__message {
+    margin: 24px 0 0;
+    line-height: 2;
+    word-break: auto-phrase;
+}
+.lp-doctor .lp-doctor__name {
+    margin: 36px 0 0;
+    color: var(--wp--preset--color--contrast);
+    font-family:  "Shippori Mincho", serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 2;
+    letter-spacing: 0.12em;
+}
+.lp-doctor .lp-doctor__name strong {
+    margin-right: 16px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+}
 @media (max-width: 999px) {
     header .wp-block-site-title a {
         font-size: 1.25rem;
@@ -992,5 +1040,26 @@ header .wp-block-button__link {
     }
     .lp-flow .lp-flow__lead {
         font-size: min(4vw, 1.25rem);
+    }
+    .lp-doctor {
+        display: block;
+        padding: 40px 0 72px;
+    }
+    .lp-doctor .lp-doctor__photo {
+        margin-right: 20px;
+    }
+    .lp-doctor .lp-doctor__photo img {
+        height: clamp(400px, 66vw, 520px);
+        border-radius: 0 36px 36px 0;
+    }
+    .lp-doctor .lp-doctor__text {
+        padding: 34px 20px 0;
+    }
+    .lp-doctor .lp-doctor__title {
+        font-size: min(5.4vw, 2rem);
+    }
+    .lp-doctor .lp-doctor__message {
+        margin-top: 18px;
+        font-size: 0.9375rem;
     }
 }
