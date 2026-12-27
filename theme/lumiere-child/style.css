@@ -695,6 +695,59 @@ header .wp-block-button__link {
     font-size: 0.875rem;
     font-weight: 400;
 }
+.lp-faq {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 5%;
+    margin-top: 0;
+    padding: 110px max(40px, calc((100vw - 1200px) / 2));
+    background: linear-gradient(180deg, #fbf1ed, #FFF 40%);
+}
+.lp-faq .lp-faq__title {
+    margin: 0;
+    font-size: clamp(1.75rem, 3.3vw, 2.625rem);
+    line-height: 1.6;
+    letter-spacing: 0.12em;
+}
+.lp-faq .lp-faq__list {
+    margin: 0;
+    border-bottom: 1px solid var(--wp--preset--color--accent-4);
+}
+.lp-faq .lp-faq__item {
+    margin: 0;
+    border-top: 1px solid var(--wp--preset--color--accent-4);
+}
+.lp-faq .lp-faq__item summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 0;
+    color: var(--wp--preset--color--contrast);
+    font-family: "Shippori Mincho", serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+}
+.lp-faq .lp-faq__item summary::-webkit-details-marker {
+    display: none;
+}
+.lp-faq .lp-faq__item summary::after {
+    content: "＋";
+    color: var(--wp--preset--color--accent);
+    font-family:  "Noto Sans JP", sans-serif;
+    font-weight: 400;
+}
+.lp-faq .lp-faq__item[open] summary::after {
+    content: "－";
+}
+.lp-faq .lp-faq__answer {
+    max-width: 680px;
+    margin: 0;
+    padding-bottom: 24px;
+    line-height: 2;
+    word-break: auto-phrase;
+}
 @media (max-width: 999px) {
     header .wp-block-site-title a {
         font-size: 1.25rem;
@@ -1061,5 +1114,22 @@ header .wp-block-button__link {
     .lp-doctor .lp-doctor__message {
         margin-top: 18px;
         font-size: 0.9375rem;
+    }
+    .lp-faq {
+        display: block;
+        padding: 72px 20px;
+    }
+    .lp-faq .lp-faq__title {
+        margin-bottom: 30px;
+        font-size: min(7vw, 2.25rem);
+        letter-spacing: 0.08em;
+    }
+    .lp-faq .lp-faq__item summary {
+        padding: 20px 0;
+        font-size: min(4.5vw, 1.0625rem);
+    }
+    .lp-faq .lp-faq__answer {
+        padding-bottom: 20px;
+        font-size: 0.875rem;
     }
 }
