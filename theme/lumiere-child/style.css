@@ -540,6 +540,14 @@ header .wp-block-button__link {
     font-size: clamp(5.5rem, 10.5vw, 9.5rem);
     line-height: 0.95;
 }
+.lp-trial .lp-trial__menu {
+    margin: 28px 0 0;
+    color: var(--wp--preset--color--contrast);
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.06em;
+}
 .lp-trial .lp-trial__cta {
     justify-content: center;
     margin: 34px 0 26px;
@@ -1056,6 +1064,9 @@ footer.wp-block-template-part {
     .lp-badge .wp-block-button__link {
         font-size: 0.75rem;
     }
+    .lp-badge strong {
+        font-size: min(4.6vw, 1.25rem);
+    }
     .lp-fv .lp-fv__ribbon {
         flex-direction: column;
         gap: 0;
@@ -1240,6 +1251,11 @@ footer.wp-block-template-part {
     .lp-trial .lp-price strong {
         margin-right: 4px;
         font-size: min(17.5vw, 5rem);
+    }
+    .lp-trial .lp-trial__menu {
+        margin-top: 20px;
+        font-size: min(3.5vw, 1rem);
+        letter-spacing: 0.02em;
     }
     .lp-trial .lp-trial__cta {
         margin: 32px 0 24px;
