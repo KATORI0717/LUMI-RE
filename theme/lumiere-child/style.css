@@ -37,10 +37,11 @@ Text Domain: lumiere-child
 .lp-fv .wp-block-cover__image-background {
     left: auto;
     right: 0;
+    top: 0;
     width: min(74%, 1100px);
     max-width: none;
-    height: calc(100% - 170px);
-    object-position: 70% 0;
+    height: calc(100% - 171px);
+    object-position: 78% 0;
     -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 40%);
     mask-image: linear-gradient(90deg, transparent 0, #000 40%);
 }
@@ -50,7 +51,7 @@ Text Domain: lumiere-child
 .lp-fv .lp-fv__body {
    --fv-width: clamp(340px, 36.8vw, 470px);
     width: min(100% - 40px, 1200px);
-    padding: 56px 0 58px;
+    padding: 152px 0 58px;
 }
 .lp-fv .lp-fv__labels {
     gap: 16px;
@@ -60,9 +61,11 @@ Text Domain: lumiere-child
 }
 .lp-fv .lp-fv__label {
     flex:1;
-    padding: 6px 0;
-    background: linear-gradient(100deg, #3f6fae, #628fc6);
-    color: #fff;
+    padding: 3px 0;
+    border: 1px solid #4877b5;
+    background: rgba(255, 255, 255, 0.55);
+    color: #2f4a6e;
+    font-family: "Shippori Mincho", serif;
     font-weight: 500;
     letter-spacing: 0.2em;
     text-align: center;
@@ -149,7 +152,7 @@ Text Domain: lumiere-child
 }
 .lp-fv .lp-fv__ribbon {
     gap: 22px;
-    padding: 18px max(20px, calc((100% - 1200px) / 2));
+    padding: 8px max(20px, calc((100% - 1200px) / 2));
     background: linear-gradient(90deg, #345f9b 0%, #4877b5 55%, #6794c9 100%);
     color: #fff;
 }
@@ -157,27 +160,32 @@ Text Domain: lumiere-child
     padding-right: 22px;
     border-right: 1px solid rgba(255, 255, 255, 0.6);
     font-family: "Shippori Mincho", serif;
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     line-height: 1.6;
     letter-spacing: 0.1em;
     white-space: nowrap;
 }
 .lp-fv .lp-fv__menu {
-    font-size: 1.1875rem;
+    font-size: 1.0625rem;
 }
 .lp-fv .lp-fv__price {
     flex-wrap: wrap;
     gap: 12px 22px;
     margin-top: 0;
-    padding: 8px max(20px, calc((100% - 1200px) / 2)) 10px;
-    background: linear-gradient(90deg, #fff 55%, #fbf1ed);
+    padding: 20px max(20px, calc((100% - 1200px) / 2)) 22px;
+    background:
+    radial-gradient(ellipse 34% 170% at 30% 0, rgba(255, 255, 255, 0.95), transparent),
+    radial-gradient(ellipse 26% 150% at 66% 100%, rgba(255, 255, 255, 0.65), transparent),
+    linear-gradient(100deg, #fbe9e2 0%, #fdf5f1 40%, #f6dfd8 78%, #edf0f7 100%);
 }
 .lp-fv .lp-fv__limited {
-    padding: 2px 14px;
-    border: 1px solid #cf8d92;
+    padding: 0 2px 2px;
+    border-bottom: 1px solid #cf8d92;
     color: #ad5460;
+    font-family: "Shippori Mincho", serif;
     font-size: 1.125rem;
     font-weight: 500;
+    letter-spacing: 0.08em;
     white-space: nowrap;
 }
 .lp-fv .lp-price {
@@ -205,25 +213,38 @@ Text Domain: lumiere-child
     white-space: nowrap;
 }
 header.wp-block-template-part {
-    background: #fbfdfe;
+    position: relative;
+    z-index: 5;
+    height: 96px;
+    margin-bottom: -96px;
+    background: none;
 }
 header.wp-block-template-part > .wp-block-group {
     padding-top: 10px !important;
     padding-bottom: 10px !important;
 }
 header .wp-block-site-title a {
-    font-size: 1.875rem;
+    font-size: 1.75rem;
 }
 header .wp-block-navigation-item__content {
-    font-size: clamp(1rem, 1.45vw, 1.125rem);
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
     transition: color 0.3s;
 }
 header .wp-block-navigation .wp-block-navigation-item__content:hover {
     color: #4877b5;
     text-decoration: none;
 }
-header .wp-block-button__link {
+header .wp-block-navigation .wp-block-button__link {
+    padding: 0.7em 1.5em;
+    border-radius: 4px;
+    background: #2f4a6e;
+    font-family: "Shippori Mincho", serif;
     font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
 }
 .lp-worry {
     display: grid;
@@ -715,7 +736,7 @@ header .wp-block-button__link {
     gap: 5%;
     margin-top: 0;
     padding: 110px max(40px, calc((100vw - 1200px) / 2));
-    background: linear-gradient(180deg, #fbf1ed, #FFF 40%);
+    background: linear-gradient(180deg, #fbf1ed 0, #FFF 45%, #f8fbfd 100%);
 }
 .lp-faq .lp-faq__title {
     margin: 0;
@@ -733,9 +754,9 @@ header .wp-block-button__link {
 }
 .lp-faq .lp-faq__item summary {
     display: flex;
-    justify-content: space-between;
+    align-items: center;
     gap: 16px;
-    padding: 24px 0;
+    padding: 24px 8px 24px 0;
     color: var(--wp--preset--color--contrast);
     font-family: "Shippori Mincho", serif;
     font-size: 1.25rem;
@@ -746,19 +767,53 @@ header .wp-block-button__link {
 .lp-faq .lp-faq__item summary::-webkit-details-marker {
     display: none;
 }
+.lp-faq .lp-faq__item summary::before,
+.lp-faq .lp-faq__answer::before {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 38px;
+    letter-spacing: 0;
+    text-align: center;
+}
+.lp-faq .lp-faq__item summary::before {
+    content: "Q";
+    background: #e3eef9;
+    color: #3f6fae;
+}
+.lp-faq .lp-faq__answer::before {
+    content: "A";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #f8e6e1;
+    color: #a04a56;
+}
 .lp-faq .lp-faq__item summary::after {
-    content: "＋";
-    color: var(--wp--preset--color--accent);
-    font-family:  "Noto Sans JP", sans-serif;
-    font-weight: 400;
+    content: "";
+    flex: none;
+    width: 10px;
+    height: 10px;
+    margin: -6px 0 0 auto;
+    border-right: 1.5px solid #4877b5;
+    border-bottom: 1.5px solid #4877b5;
+    transform: rotate(45deg);
+    transition: transform 0.3s;
 }
 .lp-faq .lp-faq__item[open] summary::after {
-    content: "－";
+    margin-top: 6px;
+    transform: rotate(225deg);
 }
 .lp-faq .lp-faq__answer {
-    max-width: 680px;
-    margin: 0;
-    padding-bottom: 24px;
+    position: relative;
+    max-width: 736px;
+    min-height: 40px;
+    margin: 0 0 28px;
+    padding: 4px 0 0 56px;
     line-height: 2;
     word-break: auto-phrase;
 }
@@ -769,7 +824,7 @@ header .wp-block-button__link {
     gap: 7%;
     margin-top: 0;
     padding: 40px max(40px, calc((100vw - 1200px) / 2)) 110px;
-    background: #FFF;
+    background: linear-gradient(180deg, #f8fbfd 0, #dfebf4 100%);
 }
 .lp-access .lp-access__map {
     margin: 0;
@@ -802,12 +857,12 @@ header .wp-block-button__link {
     gap: 12px;
     margin: 0;
     padding: 12px 0;
-    border-top: 1px solid var(--wp--preset--color--accent-5);
+    border-top: 1px solid #c3d5e4;
     line-height: 2;
     font-size: 1.0625rem;
 }
 .lp-access .lp-access__row:last-child {
-    border-bottom: 1px solid var(--wp--preset--color--accent-5);
+    border-bottom: 1px solid #c3d5e4;
 }
 .lp-access .lp-access__row strong {
     color: var(--wp--preset--color--accent);
@@ -816,62 +871,133 @@ header .wp-block-button__link {
 .lp-last {
     position: relative;
     margin-top: 0;
-    padding: 140px max(40px, calc((100vw - 1200px) / 2)) 110px;
-    background: linear-gradient(100deg, #fdf5f1 0%, #f1f6fa 34%, #dfeef6 70%);
-}
-.lp-last::before {
-    content: "";
-    position: absolute;
-    top: -1px;
-    left: 0;
-    z-index: 1;
-    width: 100%;
-    height: 80px;
-    background: linear-gradient(180deg, #FFF, rgba(255, 255, 255, 0));
+    padding: 150px 0;
+    background: linear-gradient(180deg, #dfebf4 0, #e6f0f7 60%, #FFF 100%);
 }
 .lp-last .lp-last__photo {
     position: absolute;
-    top: 0;
-    right: 0;
-    width: min(74%, 1100px);
-    height: 100%;
+    inset: 0;
     margin: 0;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 20%, #000 82%, transparent);
+    mask-image: linear-gradient(180deg, transparent, #000 20%, #000 82%, transparent);
 }
 .lp-last .lp-last__photo img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 70% 0;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 40%);
-    mask-image: linear-gradient(90deg, transparent 0, #000 40%);
+    object-position: 30% 50%;
 }
 .lp-last .lp-last__text {
     position: relative;
-    z-index: 2;
-    margin: 0;
+    box-sizing: border-box;
+    width: min(100% - 80px, 960px);
+    margin: 0 auto;
+    padding: 56px clamp(28px, 5vw, 72px) 52px;
+    border: 2px solid #FFF;
+    outline: 1px solid #FFF;
+    outline-offset: -12px;
+    background: rgba(255, 255, 255, 0.75);
+    text-align: center;
 }
 .lp-last .lp-last__title {
     margin: 0;
-    font-size: clamp(2.25rem, 4.2vw, 3.5rem);
-    line-height: 1.45;
-    letter-spacing: 0.12em;
+    font-size: clamp(1.625rem, 3vw, 2.375rem);
+    line-height: 1.5;
+    letter-spacing: 0.06em;
+}
+.lp-last .lp-last__sub {
+    margin: 10px 0 20px;
+    color: var(--wp--preset--color--accent);
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    font-weight: 500;
+    line-height: 1.7;
 }
 .lp-last .lp-last__lead {
-    margin: 22px 0 28px;
-    line-height: 2;
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 2.1;
+    word-break: auto-phrase;
+}
+.lp-last .lp-last__entry {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    margin: 36px 0 0;
+    padding: 34px 0 0;
+    border-top: 1px solid #b9cde0;
+}
+.lp-last .lp-last__web {
+    padding-right: clamp(24px, 4vw, 48px);
+}
+.lp-last .lp-last__note {
+    margin: 0 0 14px;
+    color: #a04a56;
+    font-family: "Shippori Mincho", serif;
     font-size: 1.125rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+}
+.lp-last .lp-last__note::before {
+    content: "＼";
+    margin-right: 0.6em;
+}
+.lp-last .lp-last__note::after {
+    content: "／";
+    margin-left: 0.6em;
 }
 .lp-last .lp-last__cta {
     margin: 0;
 }
+.lp-last .lp-button {
+    width: 100%;
+}
 .lp-last .lp-button .wp-block-button__link {
-    padding: 1.1em 1.8em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 84px;
+    padding: 0 12px;
     border-radius: 4px;
     background: linear-gradient(100deg, #a04a56, #b05c66);
     box-shadow: 0 4px 10px rgba(173, 84, 96, 0.14);
-    font-size: 1.125rem;
+    font-size: 1.3125rem;
     line-height: 1.4;
     white-space: nowrap;
+}
+.lp-last .lp-button .wp-block-button__link::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-top: 2px solid #FFF;
+    border-right: 2px solid #FFF;
+    transform: rotate(45deg);
+}
+.lp-last .lp-last__small {
+    margin: 10px 0 0;
+    font-size: 0.875rem;
+    line-height: 1.8;
+}
+.lp-last .lp-last__tel {
+    margin: 0;
+    padding: 14px 0 14px clamp(24px, 4vw, 48px);
+    border-left: 1px solid #b9cde0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    white-space: nowrap;
+}
+.lp-last .lp-last__tel strong {
+    display: block;
+    color: var(--wp--preset--color--contrast);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    font-variant-numeric: lining-nums;
 }
 footer.wp-block-template-part {
     margin-top: 0;
@@ -941,16 +1067,6 @@ header .wp-block-site-tagline {
 .lp-doctor .lp-doctor__message {
     font-size: 1.0625rem;
     word-break: auto-phrase;
-}
-.lp-last::after {
-    content: "";
-    position: absolute;
-    bottom: -1px;
-    left: 0;
-    z-index: 1;
-    width: 100%;
-    height: 80px;
-    background: linear-gradient(0deg, #FFF, rgba(255, 255, 255, 0));
 }
 @media (max-width: 999px) {
     header .wp-block-site-title a {
@@ -1051,16 +1167,57 @@ header .wp-block-site-tagline {
         margin: 0 0 4px;
         font-size: 1.25rem;
     }
+    .lp-fv .wp-block-cover__image-background {
+        object-position: 72% 0;
+    }
+    .lp-last .lp-last__text {
+        width: calc(100% - 40px);
+    }
+    .lp-last .lp-last__note {
+        font-size: 1rem;
+    }
+    .lp-last .lp-button .wp-block-button__link {
+        font-size: 1.0625rem;
+    }
+    .lp-last .lp-last__tel strong {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 950px) {
+    .lp-fv .wp-block-cover__image-background {
+        height: calc(100% - 250px);
+    }
+}
+@media (min-width: 1000px) {
+    .wp-block-cover.lp-fv {
+        align-items: stretch;
+        min-height: min(100svh, 1200px);
+    }
+    .lp-fv .wp-block-cover__inner-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .lp-fv .lp-fv__body {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+        padding: 136px 0 40px;
+    }
 }
 @media (max-width: 781px) {
+    header.wp-block-template-part {
+        height: 81px;
+        margin-bottom: -81px;
+    }
     .wp-block-cover.lp-fv {
-        background: linear-gradient(180deg, #dfeef6 0, #f6f9fc 370px, #fdf7f4 100%);
+        background: linear-gradient(180deg, #dfeef6 0, #dfeef6 81px, #f6f9fc 451px, #fdf7f4 100%);
     }
     .lp-fv .wp-block-cover__image-background {
         right: 0;
         width: 100%;
-        height: 330px;
-        object-position: 84% 0;
+        height: 411px;
+        object-position: 81% 0;
         -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
         mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
     }
@@ -1068,14 +1225,14 @@ header .wp-block-site-tagline {
         --fv-width: 100%;
         width: 100%;
         max-width: 470px;
-        padding: 306px 20px 26px;
+        padding: 387px 20px 26px;
     }
     .lp-fv .lp-fv__labels {
         gap: 10px;
         font-size: 1.0625rem;
     }
     .lp-fv .lp-fv__label {
-        padding: 4px 0;
+        padding: 2px 0;
     }
     .lp-fv .lp-fv__sub {
         margin-top: 14px;
@@ -1097,6 +1254,7 @@ header .wp-block-site-tagline {
     .lp-fv .lp-fv__ribbon {
         flex-direction: column;
         gap: 0;
+        padding: 12px 20px;
     }
     .lp-fv .lp-fv__trial {
         padding-right: 0;
@@ -1109,10 +1267,10 @@ header .wp-block-site-tagline {
     .lp-fv .lp-fv__price {
         justify-content: center;
         gap: 10px 14px;
-        padding: 14px 20px 22px;
+        padding: 20px 20px 24px;
     }
     .lp-fv .lp-fv__limited {
-        padding: 0 10px;
+        padding: 0 2px 2px;
         font-size: 0.9375rem;
     }
     .lp-fv .lp-price {
@@ -1338,11 +1496,23 @@ header .wp-block-site-tagline {
         letter-spacing: 0.08em;
     }
     .lp-faq .lp-faq__item summary {
-        padding: 20px 0;
-        font-size: min(4.5vw, 1.0625rem);
+        gap: 12px;
+        padding: 18px 4px 18px 0;
+        font-size: min(4.1vw, 1.0625rem);
+        letter-spacing: 0.02em;
+        word-break: auto-phrase;
+    }
+    .lp-faq .lp-faq__item summary::before,
+    .lp-faq .lp-faq__answer::before {
+        width: 32px;
+        height: 32px;
+        font-size: 1.25rem;
+        line-height: 30px;
     }
     .lp-faq .lp-faq__answer {
-        padding-bottom: 20px;
+        min-height: 32px;
+        margin-bottom: 22px;
+        padding: 2px 0 0 44px;
         font-size: 0.875rem;
     }
     .lp-access {
@@ -1372,37 +1542,47 @@ header .wp-block-site-tagline {
         font-size: 0.9375rem;
     }
     .lp-last {
-        padding: 330px 20px 56px;
-        background: linear-gradient(180deg, #dfeef6 0, #f6f9fc 370px, #fdf7f4 100%);
-    }
-    .lp-last::before {
-        height: 60px;
-    }
-    .lp-last .lp-last__photo {
-        width: 100%;
-        height: 350px;
+        padding: 110px 0 100px;
     }
     .lp-last .lp-last__photo img {
-        object-position: 84% 0;
-        -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
-        mask-image: linear-gradient(180deg, #000 72%, transparent 98%);
+        object-position: 14% 50%;
     }
-    .lp-last .lp-last__title {
-        font-size: min(9vw, 2.5rem);
-        letter-spacing: 0.08em;
+    .lp-last .lp-last__text {
+        padding: 44px 22px 38px;
     }
     .lp-last .lp-last__lead {
-        margin: 16px 0 24px;
-        font-size: min(3.8vw, 0.9375rem);
+        font-size: 0.9375rem;
     }
-    .lp-last .lp-button {
-        width: 100%;
+    .lp-last .lp-last__entry {
+        display: block;
+        margin-top: 28px;
+        padding-top: 26px;
+    }
+    .lp-last .lp-last__web {
+        padding-right: 0;
+    }
+    .lp-last .lp-last__note {
+        font-size: 0.9375rem;
+        letter-spacing: 0.02em;
+    }
+    .lp-last .lp-last__note::before {
+        margin-right: 0.3em;
+    }
+    .lp-last .lp-last__note::after {
+        margin-left: 0.3em;
     }
     .lp-last .lp-button .wp-block-button__link {
-        box-sizing: border-box;
-        width: 100%;
-        padding: 1em 0;
-        font-size: min(4.5vw, 1.125rem);
+        min-height: 72px;
+        font-size: 1rem;
+    }
+    .lp-last .lp-last__tel {
+        margin-top: 22px;
+        padding: 20px 0 0;
+        border-top: 1px solid #b9cde0;
+        border-left: none;
+    }
+    .lp-last .lp-last__tel strong {
+        font-size: 2.5rem;
     }
     .lp-footer {
         display: block;
@@ -1417,5 +1597,22 @@ header .wp-block-site-tagline {
     }
     .lp-footer .lp-footer__copy {
         margin-top: 8px;
+    }
+}
+@media (max-width: 374px) {
+    .lp-fv .wp-block-cover__image-background {
+        object-position: 72% 0;
+    }
+    .lp-last .lp-last__title {
+        font-size: 1.4375rem;
+    }
+    .lp-last .lp-last__lead {
+        font-size: 0.8125rem;
+    }
+    .lp-last .lp-last__note {
+        font-size: 0.75rem;
+    }
+    .lp-last .lp-last__tel strong {
+        font-size: 2.125rem;
     }
 }
