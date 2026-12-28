@@ -767,6 +767,13 @@ header .wp-block-navigation .wp-block-button__link {
 .lp-faq .lp-faq__item summary::-webkit-details-marker {
     display: none;
 }
+.lp-faq .lp-faq__item summary:focus {
+    outline: none;
+}
+.lp-faq .lp-faq__item summary:focus-visible {
+    outline: 2px solid #4877b5;
+    outline-offset: -4px;
+}
 .lp-faq .lp-faq__item summary::before,
 .lp-faq .lp-faq__answer::before {
     flex: none;
@@ -1614,5 +1621,67 @@ header .wp-block-site-tagline {
     }
     .lp-last .lp-last__tel strong {
         font-size: 2.125rem;
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .lp-fv .wp-block-cover__image-background {
+        animation: fv-photo 2.4s ease-out both;
+    }
+    .lp-fv .lp-fv__body > * {
+        animation: fv-up 1s ease-out both;
+    }
+    .lp-fv .lp-fv__body > :nth-child(2) {
+        animation-delay: 0.1s;
+    }
+    .lp-fv .lp-fv__body > :nth-child(3) {
+        animation-delay: 0.2s;
+    }
+    .lp-fv .lp-fv__body > :nth-child(4) {
+        animation-delay: 0.4s;
+    }
+}
+@keyframes fv-photo {
+    from {
+        opacity: 0;
+        transform: scale(1.06);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes fv-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+    .lp-button .wp-block-button__link,
+    .lp-badge .wp-block-button__link {
+        transition: opacity 0.3s, transform 0.3s;
+    }
+    .lp-button .wp-block-button__link:hover,
+    .lp-badge .wp-block-button__link:hover {
+        transform: translateY(-3px);
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .lp-faq .lp-faq__item {
+        interpolate-size: allow-keywords;
+    }
+    .lp-faq .lp-faq__item::details-content {
+        height: 0;
+        overflow: clip;
+        opacity: 0;
+        transition: height 0.4s, opacity 0.4s, content-visibility 0.4s allow-discrete;
+    }
+    .lp-faq .lp-faq__item[open]::details-content {
+        height: auto;
+        opacity: 1;
     }
 }
