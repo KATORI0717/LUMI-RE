@@ -33,3 +33,11 @@ function lumiere_enqueue_scripts() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'lumiere_enqueue_scripts' );
+
+
+// 検索結果に出る説明文
+function lumiere_meta_description() {
+	$text = '渋谷駅から徒歩5分の美容クリニック「LUMIÈRE」。毛穴・くすみ・ニキビ跡など、はじめての肌管理をご相談いただけます。※ポートフォリオ用に制作した架空のクリニックです。';
+	echo '<meta name="description" content="' . esc_attr( $text ) . '">' . "\n";
+}
+add_action( 'wp_head', 'lumiere_meta_description' );
