@@ -614,13 +614,11 @@ header .wp-block-navigation .wp-block-button__link {
 .lp-flow {
     margin-top: 0;
     padding: 110px max(40px, calc((100vw - 1200px) / 2)) 120px;
-    background: #FFF;
+    background: linear-gradient(180deg, #eef5fb, #fff 46%);
 }
 .lp-flow .lp-flow__head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin: 0 0 56px;
+    margin: 0 0 60px;
+    text-align: center;
 }
 .lp-flow .lp-flow__title {
     margin: 0;
@@ -628,58 +626,98 @@ header .wp-block-navigation .wp-block-button__link {
     line-height: 1.6;
     letter-spacing: 0.12em;
 }
-.lp-flow .lp-flow__lead {
-    margin: 0 0 12px;
-    border-bottom: 1px solid #dba39a;
-    color: var(--wp--preset--color--contrast);
-    font-family:  "Shippori Mincho", serif;
-    font-size: 1.25rem;
-    line-height: 2;
-    letter-spacing: 0.08em;
-}
 .lp-flow .lp-flow__list {
     display: grid;
-    grid-template-columns: repeat(5,1fr);
-    gap: 16px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
     margin: 0;
 }
 .lp-flow .lp-flow__item {
+    position: relative;
     margin: 0;
-    padding-top: 14px;
-    border-top: 1px solid var(--wp--preset--color--accent);
+    text-align: center;
 }
-.lp-flow .lp-flow__item:nth-child(2) {
-    margin-top: 36px;
+.lp-flow .lp-flow__item + .lp-flow__item::before {
+    content: "";
+    position: absolute;
+    top: clamp(86px, 8vw, 112px);
+    left: -20px;
+    width: 9px;
+    height: 9px;
+    border-top: 1.5px solid var(--wp--preset--color--accent);
+    border-right: 1.5px solid var(--wp--preset--color--accent);
+    transform: rotate(45deg);
 }
-.lp-flow .lp-flow__item:nth-child(3) {
-    margin-top: 72px;
+.lp-flow .lp-flow__image {
+    margin: 0;
 }
-.lp-flow .lp-flow__item:nth-child(4) {
-    margin-top: 108px;
-}
-.lp-flow .lp-flow__item:nth-child(5) {
-    margin-top: 144px;
+.lp-flow .lp-flow__image img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 .lp-flow .lp-flow__number {
+    position: absolute;
+    top: -22px;
+    left: 2px;
     margin: 0;
     color: var(--wp--preset--color--accent);
-    font-family:  "Cormorant Garamond", serif;
-    font-size: 5rem;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.75rem, 4vw, 3.5rem);
     font-variant-numeric: lining-nums;
     line-height: 1;
 }
 .lp-flow .lp-flow__item h3 {
-    margin: 10px 0 8px;
-    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    margin: 18px 0 8px;
+    font-size: clamp(1.125rem, 1.7vw, 1.375rem);
     line-height: 1.6;
     letter-spacing: 0.06em;
 }
 .lp-flow .lp-flow__text {
     margin: 0;
-    font-size: clamp(0.875rem, 1.1vw, 1rem);
+    font-size: clamp(0.8125rem, 1.05vw, 0.9375rem);
     line-height: 1.9;
     letter-spacing: 0;
     word-break: auto-phrase;
+}
+@media (max-width: 1149px) {
+    .lp-flow .lp-flow__head {
+        margin-bottom: 36px;
+    }
+    .lp-flow .lp-flow__list {
+        display: block;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    .lp-flow .lp-flow__item {
+        display: grid;
+        grid-template-columns: 40% 1fr;
+        column-gap: min(4vw, 32px);
+        padding: 18px 0;
+        text-align: left;
+    }
+    .lp-flow .lp-flow__item + .lp-flow__item::before {
+        top: -7px;
+        left: calc(20% - 5px);
+        transform: rotate(135deg);
+    }
+    .lp-flow .lp-flow__image {
+        grid-row: 1 / 3;
+        align-self: center;
+    }
+    .lp-flow .lp-flow__number {
+        top: 8px;
+        left: 0;
+        font-size: 2.5rem;
+    }
+    .lp-flow .lp-flow__item h3 {
+        align-self: end;
+        margin: 0 0 4px;
+        font-size: 1.25rem;
+    }
+    .lp-flow .lp-flow__text {
+        font-size: min(3.5vw, 1rem);
+    }
 }
 .lp-doctor {
     display: grid;
@@ -1147,33 +1185,6 @@ header .wp-block-site-tagline {
         grid-template-columns: 1fr;
         gap: 0;
     }
-    .lp-flow .lp-flow__head {
-        display: block;
-        margin-bottom: 34px;
-    }
-    .lp-flow .lp-flow__lead {
-        display: inline-block;
-        margin: 18px 0 0;
-    }
-    .lp-flow .lp-flow__list {
-        display: block;
-    }
-    .lp-flow .lp-flow__item {
-        display: grid;
-        grid-template-columns: 62px 1fr;
-        padding: 20px 0;
-    }
-    .lp-flow .lp-flow__item:nth-child(n) {
-        margin-top: 0;
-    }
-    .lp-flow .lp-flow__number {
-        grid-row: 1 / 3;
-        font-size: 4rem;
-    }
-    .lp-flow .lp-flow__item h3 {
-        margin: 0 0 4px;
-        font-size: 1.25rem;
-    }
     .lp-fv .wp-block-cover__image-background {
         object-position: 72% 0;
     }
@@ -1469,9 +1480,6 @@ header .wp-block-site-tagline {
         font-size: min(7vw, 2.25rem);
         letter-spacing: 0.08em
     }
-    .lp-flow .lp-flow__lead {
-        font-size: min(4vw, 1.25rem);
-    }
     .lp-doctor {
         display: block;
         padding: 40px 0 72px;
@@ -1752,11 +1760,52 @@ header .wp-block-site-tagline {
         pointer-events: none;
     }
     .js-shine.is-show .wp-block-button__link::before {
-        animation: shine 1.3s ease-in-out 0.9s both;
+        animation: shine 1.3s ease-in-out 0.3s both;
+    }
+    .lp-trial__cta.js-shine.is-show .wp-block-button__link::before,
+    .lp-last__cta.js-shine.is-show .wp-block-button__link::before {
+        animation: shine 1.8s ease-out both;
     }
 }
 @keyframes shine {
     to {
         transform: translateX(270%)
+    }
+}
+/* スマホの動きを少なめに（FV・写真・白いカードだけ動かす） */
+@media (prefers-reduced-motion: no-preference) and (max-width: 781px) {
+    .js-up {
+        opacity: 1;
+        transform: none;
+    }
+    .js-write {
+        -webkit-mask: none;
+        mask: none;
+    }
+    .js-photo img {
+        clip-path: none;
+        filter: none;
+        opacity: 0;
+    }
+    .js-photo.is-show img {
+        opacity: 1;
+        transition: opacity 0.5s ease-out;
+    }
+    .lp-worry__photo.js-photo img {
+        opacity: 1;
+    }
+    .lp-trial__box.js-up,
+    .lp-last__text.js-up {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    .lp-trial__box.js-up.is-show,
+    .lp-last__text.js-up.is-show {
+        opacity: 1;
+        transform: none;
+        transition-duration: 0.5s;
+    }
+    .js-shine.is-show .wp-block-button__link::before {
+        animation: shine 1.6s ease-out both;
     }
 }

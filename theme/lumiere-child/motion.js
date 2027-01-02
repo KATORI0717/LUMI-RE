@@ -4,6 +4,10 @@ const photoItems = document.querySelectorAll( '.lp-worry__photo, .lp-reason__pho
 const writeItems = document.querySelectorAll( '.lp-worry__title, .lp-reason__title' );
 const shineItems = document.querySelectorAll( '.lp-fv__cta, .lp-trial__cta, .lp-last__cta' );
 
+// スマホは画面に入ったらすぐ、PCは少し入ってから動かす
+const isPhone = window.matchMedia( '(max-width: 781px)' ).matches;
+const startLine = isPhone ? '0px' : '0px 0px -8% 0px';
+
 // 画面に入ったら、is-showを１回だけつける
 const observer = new IntersectionObserver( function ( entries ) {
     entries.forEach( function ( entry ) {
@@ -12,7 +16,7 @@ const observer = new IntersectionObserver( function ( entries ) {
             observer.unobserve( entry.target );
         }
     } );
-}, {rootMargin: '0px 0px -12% 0px' } );
+}, { rootMargin: startLine } );
 
 // リストの場所に、動きのクラスをつけて見張る
 function setMotion( items, className ) {
