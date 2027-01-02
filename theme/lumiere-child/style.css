@@ -1199,6 +1199,16 @@ header .wp-block-site-tagline {
     .lp-last .lp-last__tel strong {
         font-size: 2rem;
     }
+    .lp-doctor,
+    .lp-access {
+        gap: 5%;
+    }
+    .lp-access .lp-access__note {
+        font-size: 0.75rem;
+    }
+    .lp-access .lp-access__row {
+        grid-template-columns: 4.5em 1fr;
+    }
 }
 @media (max-width: 950px) {
     .lp-fv .wp-block-cover__image-background {
