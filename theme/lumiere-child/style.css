@@ -50,7 +50,7 @@ Text Domain: lumiere-child
 }
 .lp-fv .lp-fv__body {
    --fv-width: clamp(340px, 36.8vw, 470px);
-    width: min(100% - 40px, 1200px);
+    width: min(100% - 80px, 1200px);
     padding: 152px 0 58px;
 }
 .lp-fv .lp-fv__labels {
@@ -152,7 +152,7 @@ Text Domain: lumiere-child
 }
 .lp-fv .lp-fv__ribbon {
     gap: 22px;
-    padding: 8px max(20px, calc((100% - 1200px) / 2));
+    padding: 8px max(40px, calc((100% - 1200px) / 2));
     background: linear-gradient(90deg, #345f9b 0%, #4877b5 55%, #6794c9 100%);
     color: #fff;
 }
@@ -172,7 +172,7 @@ Text Domain: lumiere-child
     flex-wrap: wrap;
     gap: 12px 22px;
     margin-top: 0;
-    padding: 20px max(20px, calc((100% - 1200px) / 2)) 22px;
+    padding: 20px max(40px, calc((100% - 1200px) / 2)) 22px;
     background:
     radial-gradient(ellipse 34% 170% at 30% 0, rgba(255, 255, 255, 0.95), transparent),
     radial-gradient(ellipse 26% 150% at 66% 100%, rgba(255, 255, 255, 0.65), transparent),
@@ -220,8 +220,7 @@ header.wp-block-template-part {
     background: none;
 }
 header.wp-block-template-part > .wp-block-group {
-    padding-top: 10px !important;
-    padding-bottom: 10px !important;
+    padding: 10px max(40px, calc((100% - 1200px) / 2)) !important;
 }
 header .wp-block-site-title a {
     font-size: 1.75rem;
@@ -506,7 +505,7 @@ header .wp-block-navigation .wp-block-button__link {
     align-items: center;
     min-height: 100vh;
     margin-top: 0;
-    padding: 80px max(8vw, calc((100vw - 1200px) / 2));
+    padding: 80px max(40px, calc((100vw - 1200px) / 2));
     background: linear-gradient(115deg, #f9ebe6 0%, #e6eef8 34%, #c5dfec 72%, #b5d3df 100%);
 }
 .lp-trial .lp-trial__box {
@@ -1228,6 +1227,10 @@ header .wp-block-site-tagline {
         height: 81px;
         margin-bottom: -81px;
     }
+    header.wp-block-template-part > .wp-block-group {
+        padding-right: 20px !important;
+        padding-left: 20px !important;
+    }
     .wp-block-cover.lp-fv {
         background: linear-gradient(180deg, #dfeef6 0, #dfeef6 81px, #f6f9fc 451px, #fdf7f4 100%);
     }
@@ -1807,5 +1810,54 @@ header .wp-block-site-tagline {
     }
     .js-shine.is-show .wp-block-button__link::before {
         animation: shine 1.6s ease-out both;
+    }
+}
+/* スマホとタブレットのメニューを開いたとき */
+header .wp-block-navigation :focus:not(:focus-visible) {
+    outline: none;
+}
+@media (max-width: 999px) {
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open {
+        padding: 28px 40px 40px;
+        background: linear-gradient(160deg, #dfeef6 0%, #f6f9fc 48%, #fbeae4 100%) !important;
+        color: var(--wp--preset--color--contrast) !important;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-close {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-close svg {
+        width: 32px;
+        height: 32px;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+        align-items: center;
+        gap: 40px;
+        padding-top: 96px;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container {
+        align-items: center;
+        gap: 26px;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item__content {
+        padding: 4px 16px;
+        font-size: 1.25rem;
+        letter-spacing: 0.12em;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-buttons,
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-button {
+        width: 100%;
+    }
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-button__link {
+        display: block;
+        padding: 18px 16px;
+        background: linear-gradient(100deg, #a04a56, #b05c66);
+        font-size: 1.0625rem;
+        text-align: center;
+    }
+}
+@media (max-width: 781px) {
+    header .wp-block-navigation .wp-block-navigation__responsive-container.is-menu-open {
+        padding: 24px 20px 32px;
     }
 }
